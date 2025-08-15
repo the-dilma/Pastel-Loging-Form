@@ -1,0 +1,87 @@
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(-45deg, #fbc2eb, #a6c1ee, #fcd3a1, #a1f3c3);
+    background-size: 400% 400%;
+    animation: gradientShift 12s ease infinite;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+@keyframes gradientShift {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+.container {
+    background: white;
+    padding: 2rem;
+    border-radius: 20px;
+    box-shadow: 0px 10px 25px rgba(0,0,0,0.2);
+    width: 350px;
+    transition: 0.3s;
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    opacity: 0;
+    transform: translateX(50px);
+    pointer-events: none;
+    transition: all 0.4s ease;
+}
+
+.form.active {
+    opacity: 1;
+    transform: translateX(0);
+    pointer-events: auto;
+}
+
+h2 {
+    text-align: center;
+    color: #333;
+}
+
+input, select {
+    margin: 10px 0;
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    outline: none;
+    font-size: 14px;
+}
+
+button {
+    background: #f8b500;
+    border: none;
+    padding: 12px;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    color: white;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #e1a600;
+}
+
+.switch {
+    text-align: center;
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+.switch a {
+    color: #f8b500;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.edu {
+    display: flex;
+    flex-direction: column;
+    margin: 10px 0;
+}
